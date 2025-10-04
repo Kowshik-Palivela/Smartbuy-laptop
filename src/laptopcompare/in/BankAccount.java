@@ -10,6 +10,7 @@ class BankAccount {
     /**
      * Constructor for BankAccount. Initializes with a default balance.
      */
+    // hi new 
     public BankAccount() {
         this.balance = 1000.00; // Initial balance
         System.out.println("           Initial bank balance: $" + this.balance);
